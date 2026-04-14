@@ -1,0 +1,114 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: antiquewhite;
+}
+.webpage{
+    /* border: 1px solid green; */
+    background-color: antiquewhite;
+    width: 72%;
+    height: fit-content ;
+    /* display: flex; */
+    justify-content: space-around;
+    margin-left: 15%;
+    position: relative;
+    box-shadow: 5px 10px 10px 15px grey;
+}
+.first{
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('../img/pexels-pixabay-274973.jpg');
+    height: 700px;
+    background-size: cover;
+    background-position: 0px -150px;
+    /* position: relative; */
+}
+.first nav{
+    display: flex;
+    justify-content: space-around;
+    padding: 60px;
+    color: whitesmoke;
+}
+
+.first .writeup{
+    margin-left: 3%;
+    text-align: center;
+    color: antiquewhite;
+}
+.first .writeup .blue{
+    color: cadetblue;
+}
+
+.first .writeup h3{
+    font-size: 80px;
+    font-weight: lighter;
+}
+.first .writeup .white{
+    color: white;
+    font-weight: 600;
+}
+.first nav .menu{
+    margin-right: -200px;
+}
+.first nav .brands{
+    margin-left: -200px;
+}
+
+.first .buttons{
+    margin-left: 20%;
+    margin-right: 20%;
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.first .buttons .all{
+    padding: 10px;
+    border-radius: 40px;
+    border: 1px solid whitesmoke;
+    background-color: inherit;
+    color: white;
+}
+.first .buttons .all:hover{
+    background-color: cadetblue;
+    cursor: pointer;
+}
+
+.webpage .pictures{
+    display: flex;
+    justify-content: space-around;
+    margin-left: 15%;
+    margin-right: 10%;
+    margin-top: 60px;
+
+}
+.webpage .pictures .line1 .img{
+    margin-bottom: 30px;
+    border-radius: 5px;
+
+}
+.webpage .pictures .line1 .img{
+    position: relative;
+    top: -130px;
+}
+.bigbox{
+    position: absolute;
+    background-color: whitesmoke;
+    height: fit-content;
+    width: fit-content;
+    top: 15%;
+    left: 97%;
+    box-shadow: 1px 1px 1px 1px grey;
+    
+
+}
+.bigbox .box{
+    border-bottom: 1px solid grey;
+    height: fit-content;
+    width: fit-content;
+    padding: 10px;
+    color: grey;
+    /* background-color: antiquewhite; */
+}
+.bigbox .box:hover{
+    cursor: pointer;
+    transition: .6s;
+    transform: scale(1.1);
+}
